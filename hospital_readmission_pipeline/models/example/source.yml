@@ -1,0 +1,11 @@
+
+version: 2
+
+sources:
+  - name: readmissions_raw
+    database: AMDORE_READMISSION_RAW
+    schema: RAW_DATA
+    tables:
+      - name: diabetic_readmissions_raw
+
+      

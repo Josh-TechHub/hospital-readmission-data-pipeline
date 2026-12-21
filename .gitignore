@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+credentials.json
+token.pickle
+profiles.yml
+team_login_details.txt
+team_login_details_backup.txt
+*_public_key.txt
+team_login_details*.txt
+
+# Generated sensitive files
+generated_users.sql
+
+# Temporary files
+*.log
+# Test credentials
+portal_test_password
+
+# Team registration data
+Documentation/Amdor_Snowflake_Team_Access_Registration.xlsx
+
+# All generated team login files
+Team_access_automation/team_login_details*.txt
